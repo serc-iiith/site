@@ -1,5 +1,37 @@
 [
     {
+        "slug": "iiit-hyderabad-invites-project-proposals-for-dass-course-january-april-2027",
+        "name": "SERC, IIIT Hyderabad Invites Project Proposals for DASS Course – January–April 2027",
+        "eventURL": "",
+        "location": "SERC, IIIT Hyderabad",
+        "locationURL": "",
+        "summary": "SERC Invites Project Proposals for DASS Course – January–April 2027",
+        "detail": "The Software Engineering Research Center (SERC) at IIIT Hyderabad invites startups, companies, non-governmental organizations (NGOs), research groups, and individuals to submit project proposals for the Design and Analysis of Software Systems (DASS) course for the January–April 2027 semester.\n\nAs part of this initiative, second-year undergraduate students will work in teams of 4–5 members to develop software solutions addressing real-world challenges. The course focuses on software development in the AI-native era, incorporating modern AI-assisted development practices.\n\nEach participating organization or individual will have a dedicated student team working on the proposed project throughout the semester. The expected outcomes include working and deployed software along with project documentation.\n\nOver the years, the DASS course has successfully delivered more than 450 projects in collaboration with 200+ partners, with several projects currently deployed and in production.\n\nInterested organizations and individuals are invited to submit their project proposals. A preliminary idea of approximately 200 words is sufficient to get started, and the course team will assist in refining the project scope. Project partners are expected to provide requirements, feedback, and guidance to the student team, requiring approximately one hour per week.\n\nLast date for proposal submission: 20 December 2026\n\nSubmit your project proposal:\nhttps://forms.gle/crrGqgr9iD9M68qPA\n\nSERC encourages startups, organizations, NGOs, research groups, and individuals to take advantage of this opportunity to collaborate with IIIT Hyderabad students and contribute to meaningful, real-world software development.",
+        "startTime": "2026-12-15T10:01",
+        "endTime": "2026-12-20T11:01",
+        "hasTime": true,
+        "eventType": "other",
+        "schemaType": "NewsArticle",
+        "imageURLs": [
+            "/images/news/iiit-hyderabad-invites-project-proposals-for-dass-course-january-april-2027.jpg"
+        ],
+        "presenters": [
+            "Prof. Karthik Vaidhyanathan"
+        ],
+        "otherURLs": {
+            "code": "",
+            "pdf": "",
+            "slides": "",
+            "video": ""
+        },
+        "otherURLLabels": {
+            "code": "",
+            "pdf": "",
+            "slides": "",
+            "video": ""
+        }
+    },
+    {
         "slug": "iiit-hyderabad-invites-organizations-to-collaborate-on-student-led-software-development-projects",
         "name": "IIIT Hyderabad Invites Organizations to Collaborate on Student-Led Software Development Projects",
         "eventURL": "https://serc.iiit.ac.in/",
