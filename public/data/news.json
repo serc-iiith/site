@@ -94,6 +94,44 @@
         }
     },
     {
+        "slug": "serc-successfully-organizes-anrf-funded-sustaind-workshop-on-sustainable-agentic-ai-systems",
+        "name": "SERC Successfully Organizes ANRF-Funded SustAInd Workshop on Sustainable Agentic AI Systems",
+        "eventURL": "https://sa4s-serc.github.io/sustaind/workshop",
+        "location": "SERC, IIIT Hyderabad",
+        "locationURL": "https://share.google/j5w6eZzAt9P7jwJ3d",
+        "summary": "SustAInd Workshop on Engineering Sustainable Agentic AI Systems Successfully Conducted at IIIT Hyderabad",
+        "detail": "The Software Engineering Research Center (SERC) at IIIT Hyderabad successfully organized a one-day hands-on workshop titled \"Engineering Sustainable Agentic AI Systems\" on 4 December 2026, under the ANRF-funded SustAInd project.\n\nThe workshop received an encouraging response, attracting over 250 applications, with 40 participants selected from diverse academic disciplines and institutions across different states.\n\nThe programme featured expert sessions on energy-efficient Agentic AI design, code smells and technical debt, self-adaptation, and AgentOps for sustainable Agentic AI systems. A key highlight was the launch of the Green AI Lab at IIIT Hyderabad.\n\nThe workshop also included a hands-on hackathon, where participants worked on improving the energy efficiency of an Agentic AI system and addressing software design and implementation issues.\n\nThe initiative provided participants with practical exposure to sustainable AI engineering and reinforced SERC's commitment to advancing research and awareness in Sustainable AI.",
+        "startTime": "2026-12-04T09:00",
+        "endTime": "2026-12-04T18:06",
+        "hasTime": true,
+        "eventType": "workshop",
+        "schemaType": "Event",
+        "imageURLs": [
+            "/images/news/serc-successfully-organizes-anrf-funded-sustaind-workshop-on-sustainable-agentic-ai-systems.jpg"
+        ],
+        "presenters": [
+            "Prof. Karthik Vaidhyanathan",
+            "Aneetta Sara",
+            "Akhila Matathammal",
+            "Chandrasekar S",
+            "Arihant Tripathy",
+            "shaunak.biswas@research.iiit.ac.in",
+            "Ch Pavan Harshit"
+        ],
+        "otherURLs": {
+            "code": "",
+            "pdf": "",
+            "slides": "",
+            "video": ""
+        },
+        "otherURLLabels": {
+            "code": "",
+            "pdf": "",
+            "slides": "",
+            "video": ""
+        }
+    },
+    {
         "slug": "serc-research-paper-accepted-at-isec-2027-measuring-host-language-overhead-in-onnx-inference",
         "name": "SERC Research Paper Accepted at ISEC 2027: Measuring Host Language Overhead in ONNX Inference",
         "eventURL": "https://conf.researchr.org/home/isec-2027",
