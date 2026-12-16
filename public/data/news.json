@@ -1,5 +1,35 @@
 [
     {
+        "slug": "iiit-hyderabad-invites-organizations-to-collaborate-on-student-led-software-development-projects",
+        "name": "IIIT Hyderabad Invites Organizations to Collaborate on Student-Led Software Development Projects",
+        "eventURL": "https://serc.iiit.ac.in/",
+        "location": "SERC, IIIT Hyderabad",
+        "locationURL": "https://share.google/j5w6eZzAt9P7jwJ3d",
+        "summary": "SERC Invites Industry Collaboration for Student-Led Software Projects",
+        "detail": "The Software Engineering Research Center (SERC) at IIIT Hyderabad invites startups, companies, and other organizations to collaborate with its students through the Design and Analysis of Software Systems (DASS) course for the January–April 2027 semester.\n\nAs part of this initiative, over 250 second-year undergraduate students will work in teams on real-world software development projects. The course provides students with hands-on experience in specifying, designing, developing, and evaluating software systems using modern tools and AI-powered coding agents.\n\nSince 2013, the DASS course has successfully delivered more than 450 software projects, collaborating with over 200 clients, including startups and enterprises. Several of these projects have been deployed and are actively used in practice.\n\nOrganizations with interesting software challenges or project ideas are encouraged to collaborate with IIIT Hyderabad and benefit from the technical expertise and creativity of its students.\n\nInterested organizations can register their project proposals here:\n\nhttps://forms.gle/wpxDo8RUE5k47Da97",
+        "startTime": "2026-12-07T10:31",
+        "endTime": "2026-12-08T10:31",
+        "hasTime": true,
+        "eventType": "other",
+        "schemaType": "NewsArticle",
+        "imageURLs": [
+            "/images/news/iiit-hyderabad-invites-organizations-to-collaborate-on-student-led-software-development-projects.jpg"
+        ],
+        "presenters": [],
+        "otherURLs": {
+            "code": "",
+            "pdf": "",
+            "slides": "",
+            "video": ""
+        },
+        "otherURLLabels": {
+            "code": "",
+            "pdf": "",
+            "slides": "",
+            "video": ""
+        }
+    },
+    {
         "slug": "workshop-on-engineering-sustainable-agentic-ai-systems",
         "name": "Workshop on Engineering Sustainable Agentic AI Systems",
         "eventURL": "https://serc.iiit.ac.in/",
