@@ -132,6 +132,41 @@
         }
     },
     {
+        "slug": "serc-research-paper-accepted-at-acm-iot-2026",
+        "name": "SERC Research Paper Accepted at ACM IoT 2026",
+        "eventURL": "",
+        "location": "United Kingdom",
+        "locationURL": "",
+        "summary": "SERC Research Paper Accepted at ACM IoT 2026",
+        "detail": "A research paper titled “Digital Twins for Uncertainty Mitigation in Self-Adaptive Smart City IoT Systems” has been accepted at the 16th International Conference on the Internet of Things (ACM IoT 2026).\n\nThe paper explores how Digital Twins can support self-adaptive Internet of Things (IoT) systems by addressing uncertainty in dynamic smart city environments. The research proposes an approach that distinguishes between epistemic uncertainty (uncertainty arising from limited knowledge) and aleatoric uncertainty (uncertainty arising from inherent variability), and integrates uncertainty-aware decision-making into runtime adaptation.\n\nThe work aims to improve system resilience, recovery accuracy and actuation efficiency in real-world IoT environments.\n\nThe research was carried out collaboratively by Bala Likhith Kanigolla, Sasidhar Varada, Philipp Zech and Prof. Karthik Vaidhyanathan, bringing together researchers from the International Institute of Information Technology Hyderabad (IIITH) and Universität Innsbruck, Austria.\n\nThis achievement highlights SERC's continued research contributions in Digital Twins, self-adaptive systems and smart city IoT applications.",
+        "startTime": "2026-12-02T10:53",
+        "endTime": "2026-12-16T11:53",
+        "hasTime": true,
+        "eventType": "seminar",
+        "schemaType": "Event",
+        "imageURLs": [
+            "/images/news/4.jpg"
+        ],
+        "presenters": [
+            "Sasidhar Varada",
+            "Philipp Zech",
+            "Bala Likhith Kanigolla",
+            "Karthik Vaidhyanathan"
+        ],
+        "otherURLs": {
+            "code": "",
+            "pdf": "",
+            "slides": "",
+            "video": ""
+        },
+        "otherURLLabels": {
+            "code": "",
+            "pdf": "",
+            "slides": "",
+            "video": ""
+        }
+    },
+    {
         "slug": "serc-research-paper-accepted-at-isec-2027-measuring-host-language-overhead-in-onnx-inference",
         "name": "SERC Research Paper Accepted at ISEC 2027: Measuring Host Language Overhead in ONNX Inference",
         "eventURL": "https://conf.researchr.org/home/isec-2027",
