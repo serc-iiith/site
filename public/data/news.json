@@ -1,5 +1,37 @@
 [
     {
+        "slug": "prof-y-raghu-reddy-participates-in-the-3rd-ficci-telangana-education-conclave",
+        "name": "Prof. Y. Raghu Reddy Participates in the 3rd FICCI Telangana Education Conclave",
+        "eventURL": "https://ficci.in/event-details/27112644180277",
+        "location": "Avasa Hotel, Hitech City",
+        "locationURL": "https://maps.app.goo.gl/uwE81TasVka6N26Z6",
+        "summary": "Prof. Y. Raghu Reddy Participates in the 3rd FICCI Telangana Education Conclave",
+        "detail": "Prof. Y. Raghu Reddy, Professor and Head of the Software Engineering Research Centre (SERC), IIIT Hyderabad, participated in the 3rd Edition of the FICCI Telangana Education Conclave, held at Avasa Hotel, Hyderabad.\n\nThe conclave, themed “Education 5.0: Building Human-Centric, AI-Augmented Learning Ecosystems,” brought together educators, industry representatives and thought leaders to discuss key developments shaping the future of education. The discussions covered the future of learning and educators, institutional transformation, measuring excellence, and employability and workforce readiness.\n\nProf. Raghu Reddy participated in a panel discussion on rankings, reputation and institutional excellence in an AI-driven world. The discussion explored the meaning of institutional excellence and the evolving role of rankings and reputation in the changing higher education landscape.\n\nThe panel was moderated by M. V. Reddy of SentraForge AI, with Usha Reddy of GVK International Schools, Surya Kumar of IIT Hyderabad, and Dr. Karnak Roy of ASCI as fellow panelists.\n\nHis participation provided an opportunity to contribute to discussions on the future of higher education and the role of institutions in an increasingly AI-driven world.",
+        "startTime": "2026-12-19T08:06",
+        "endTime": "2026-12-19T21:06",
+        "hasTime": true,
+        "eventType": "seminar",
+        "schemaType": "Event",
+        "imageURLs": [
+            "/images/news/prof-y-raghu-reddy-participates-in-the-3rd-ficci-telangana-education-conclave.png"
+        ],
+        "presenters": [
+            "Prof. Raghu Reddy"
+        ],
+        "otherURLs": {
+            "code": "",
+            "pdf": "",
+            "slides": "",
+            "video": ""
+        },
+        "otherURLLabels": {
+            "code": "",
+            "pdf": "",
+            "slides": "",
+            "video": ""
+        }
+    },
+    {
         "slug": "iiit-hyderabad-invites-project-proposals-for-dass-course-january-april-2027",
         "name": "SERC, IIIT Hyderabad Invites Project Proposals for DASS Course – January–April 2027",
         "eventURL": "",
