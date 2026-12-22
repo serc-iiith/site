@@ -1,5 +1,44 @@
 [
     {
+        "slug": "serc-researchers-secure-multiple-paper-acceptances-at-icse-2027",
+        "name": "SERC Researchers Secure Multiple Paper Acceptances at ICSE 2027",
+        "eventURL": "https://conf.researchr.org/home/icse-2027",
+        "location": "The Convention Centre Dublin (CCD)",
+        "locationURL": "https://conf.researchr.org/venue/icse-2027/icse-2027-venue",
+        "summary": "SERC Researchers Secure Multiple Paper Acceptances at ICSE 2027",
+        "detail": "The Software Engineering Research Centre (SERC), IIIT Hyderabad, has achieved a significant research milestone with multiple paper acceptances across different tracks of the 49th International Conference on Software Engineering (ICSE 2027), one of the leading international conferences in software engineering.\n\nThe accepted contributions span several research areas and conference tracks:\n\nSE in Practice (SEIP) – Full Paper\n\nHow Much do Patterns Help in Architecting Agentic AI Systems for Industrial Plants?\n\nNew Ideas and Emerging Results (NIER)\n\nCan Coding Agents Read Their Own Writes? Self-Induced Staleness and a Cache-Preserving Fix\n\nTools and Demonstrations Track\n\nAutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models\n\nALIGN: A Tool for Finding and Preventing Stale Edits in Coding Agents\n\nDoctoral Symposium\n\nIntermediate Representations of Natural Language Requirements for System-Level Test Generation\n\nSE4ALL Workshop\n\nTask-Level Web Accessibility Testing with Constrained LLM Agents\n\nThese acceptances highlight SERC's research contributions across emerging areas such as Agentic AI, AI-assisted software engineering, coding agents, software architecture, system-level testing and web accessibility.\n\nCongratulations to all the faculty members, student researchers and collaborators involved in this achievement. The SERC team looks forward to presenting its research contributions at ICSE 2027 in Dublin, Ireland.",
+        "startTime": "2026-12-22T08:47",
+        "endTime": "2026-12-22T09:47",
+        "hasTime": true,
+        "eventType": "paper",
+        "schemaType": "Event",
+        "imageURLs": [
+            "/images/news/serc-researchers-secure-multiple-paper-acceptances-at-icse-2027.png"
+        ],
+        "presenters": [
+            "Prof. Karthik Vaidhyanathan",
+            "Brahma Reddy K",
+            "Arihant Tripathy",
+            "Vijay A",
+            "Divijh Mangtani",
+            "Rudra Choudhary",
+            "Chandrasekar Sridhar",
+            "Pavan Ch"
+        ],
+        "otherURLs": {
+            "code": "",
+            "pdf": "",
+            "slides": "",
+            "video": ""
+        },
+        "otherURLLabels": {
+            "code": "",
+            "pdf": "",
+            "slides": "",
+            "video": ""
+        }
+    },
+    {
         "slug": "prof-y-raghu-reddy-participates-in-the-3rd-ficci-telangana-education-conclave",
         "name": "Prof. Y. Raghu Reddy Participates in the 3rd FICCI Telangana Education Conclave",
         "eventURL": "https://ficci.in/event-details/27112644180277",
